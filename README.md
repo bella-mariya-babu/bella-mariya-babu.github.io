@@ -36,7 +36,7 @@ data cleaning, transformation, and geospatial analysis. Delivered
 findings and visualisations to senior stakeholders as the sole data
 science contributor.
 
-[View Project](https://github.com/bella-mariya-babu/leafy-haven-analysis)
+[View Project](https://github.com/bella-mariya-babu/leafy-haven-data-management)
 
 
 ### Housing Affordability Dashboard - Melbourne
@@ -46,7 +46,7 @@ Built an interactive dashboard analysing housing affordability trends
 across Melbourne suburbs. Identified key drivers impacting
 affordability using statistical analysis and visualisation.
 
-[View Project](#)
+[View Project](https://github.com/bella-mariya-babu/housing-affordability-dashboard)
 
 
 ### Mental Health Classification Model - Kaggle Top 30
