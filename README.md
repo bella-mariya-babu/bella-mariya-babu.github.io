@@ -39,15 +39,15 @@ science contributor.
 [View Project](https://github.com/bella-mariya-babu/leafy-haven-data-management)
 
 
-### Housing Affordability Dashboard - Melbourne
-Tools: R · R Shiny
+### Housing Affordability Dashboard - Victorian LGAs, focus on Melbourne
+Tools: R · R Shiny · plotly · leaflet
 
 Built an interactive dashboard analysing housing affordability trends
-across Melbourne suburbs. Identified key drivers impacting
-affordability using statistical analysis and visualisation.
+across Victorian local government areas, with a focus on Melbourne.
+Compared economic indicators (interest charges, dwelling prices, wages)
+and mapped rental affordability by region from 2000 to 2024.
 
-[View Project](https://github.com/bella-mariya-babu/housing-affordability-dashboard)
-
+[Live App](https://bellababu.shinyapps.io/housing-affordability/) · [View Code](https://github.com/bella-mariya-babu/housing-affordability-dashboard)
 
 ### Mental Health Classification Model - Kaggle Top 30
 Tools: Python · scikit-learn · pandas
